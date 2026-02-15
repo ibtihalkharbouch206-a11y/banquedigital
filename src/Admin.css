@@ -1,0 +1,318 @@
+body {
+  background: #f6f8fb;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.admin-container {
+  padding: 2rem;
+}
+
+.admin-container h1 {
+  font-size: 28px;
+}
+
+.admin-subtitle {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.admin-card {
+  color: rgb(255, 255, 255);
+  padding: 1.8rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.admin-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.admin-card .big {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.admin-card span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.admin-card.blue {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+.admin-card.green {
+  background: linear-gradient(135deg, #16a34a, #166534);
+}
+
+.admin-card.purple {
+  background: linear-gradient(135deg, #9333ea, #6b21a8);
+}
+
+.admin-card.orange {
+  background: linear-gradient(135deg, #f97316, #c2410c);
+}
+
+.table-box {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+.table-box h2 {
+  margin-bottom: 1rem;
+ 
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f1f5f9;
+}
+
+th,
+td {
+  padding: 0.9rem;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+th {
+  font-size: 14px;
+  color: #475569;
+}
+
+td {
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn {
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  color: white;
+  transition: 0.2s;
+}
+
+.btn.edit {
+  background: #2563eb;
+}
+
+.btn.edit:hover {
+  background: #1e40af;
+}
+
+.btn.delete {
+  background: #dc2626;
+}
+
+.btn.delete:hover {
+  background: #991b1b;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 2rem;
+}
+
+.error {
+  color: #dc2626;
+}
+.table-selector-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.pill-wrapper {
+  display: flex;
+  background-color: #f2f2f2; 
+  padding: 6px;
+  border-radius: 100px;
+  gap: 5px;
+  border: 1px solid #e0e0e0;
+}
+
+.pill-wrapper button {
+  border: none;
+  background: transparent;
+  padding: 10px 25px;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pill-wrapper button.active {
+  background-color: #ffffff; 
+  color: #000;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: #2e63d6;
+}
+
+.pill-wrapper button:hover:not(.active) {
+  color: #333;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+.dark-mode .admin-page {
+  background:#121212;
+}
+.dark-mode .admin-card.blue {
+  background: linear-gradient(135deg, #09296c, #1e40af);
+}
+
+.dark-mode .admin-card.green {
+  background: linear-gradient(135deg, #0a5827, #166534);
+}
+
+.dark-mode .admin-card.purple {
+  background: linear-gradient(135deg, #3a0f62, #6b21a8);
+}
+
+.dark-mode .admin-card.orange {
+  background: linear-gradient(135deg, #73370d, #c2410c);
+}
+.dark-mode .table-box {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+.dark-mode .table-box h2 {
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.dark-mode .table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dark-mode .thead {
+  background: #f1f5f9;
+}
+
+.dark-mode .th,
+.dark-mode .td {
+  padding: 0.9rem;
+  border-bottom: 1px solid #8f9aaf;
+  text-align: left;
+}
+
+.dark-mode .th {
+  font-size: 14px;
+  color: #475569;
+}
+
+.dark-mode .td {
+  font-size: 14px;
+}
+
+.dark-mode .actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.dark-mode .btn {
+  border: none;
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  color: rgb(248, 248, 248);
+  transition: 0.2s;
+}
+
+.dark-mode .btn.edit {
+  background: #2563eb;
+}
+
+.dark-mode .btn.edit:hover {
+  background: #1e40af;
+}
+
+.dark-mode .btn.delete {
+  background: #7d1111;
+}
+
+.dark-mode .btn.delete:hover {
+  background: #991b1b;
+}
+
+.dark-mode .loading,
+.dark-mode .error {
+  text-align: center;
+  padding: 2rem;
+}
+
+.dark-mode .error {
+  color: #dc2626;
+}
+.table-selector-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.dark-mode .pill-wrapper {
+  display: flex;
+  background-color: #f2f2f2; 
+  padding: 6px;
+  border-radius: 100px;
+  gap: 5px;
+  border: 1px solid #e0e0e0;
+}
+
+.dark-mode .pill-wrapper button {
+  border: none;
+  background: transparent;
+  padding: 10px 25px;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .pill-wrapper button.active {
+  background-color: #0f50b8; 
+  color: #f8f4f4;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(238, 230, 230, 0.1);
+  background-color: #2d323a;
+}
+
+.dark-mode .pill-wrapper button:hover:not(.active) {
+  color: #020101;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+

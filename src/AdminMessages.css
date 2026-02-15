@@ -1,0 +1,161 @@
+.top-bar {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.top-bar input {
+  margin-left: 5px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 6px 10px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top-bar input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+.messages-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.messages-table th,
+.messages-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.messages-table thead {
+  background: #1f2937;
+  color: white;
+  font-weight: 500;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.clickable {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.clickable:hover {
+  background: #eef2ff;
+}
+
+
+.status {
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status.en_attente {
+  background: #fde68a;
+  color: #78350f;
+}
+
+.status.résolu {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+
+.en_attente {
+  background: #fff7ed;
+}
+
+
+.delete-btn {
+  border: none;
+  background: #dc2626;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #991b1b;
+}
+
+@media (max-width: 600px) {
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .messages-table th,
+  .messages-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+.dark-mode .messages-page{
+  background-color: #121212;
+}
+.dark-mode .top-bar input {
+  margin-left: 5px;
+  border-radius: 8px;
+  border: 1px solid #696767;
+  padding: 6px 10px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dark-mode .top-bar input:focus {
+  border-color: #102655;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+.dark-mode .messages-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color:#323131;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+.dark-mode .messages-table thead {
+  background: #1e1e1e;
+  color: rgb(46, 43, 43);
+  font-weight: 500;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.dark-mode .status.en_attente {
+  background: #e5b805;
+  color: #78350f;
+}
+
+.dark-mode .status.résolu {
+  background: #09cb4d;
+  color: #0b4821;
+}
+
+
+.dark-mode .en_attente {
+  background: #474646;
+}
+.dark-mode .clickable:hover {
+  background: #2a2b2d;
+}

@@ -1,0 +1,188 @@
+.Transaction-page {
+  min-height: 100vh;
+  background: #f6f7f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem 1rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.Transaction-page h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: #000000;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+.tabs {
+  display: flex;
+  background: #ededf0;
+  border-radius: 999px;
+  padding: 0.35rem;
+  width: 100%;
+  max-width: 720px;
+  margin-bottom: 1.5rem;
+}
+
+.tabs button {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.tabs button.active {
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.transaction-card {
+  background: white;
+  width: 100%;
+  max-width: 720px;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+
+}
+
+.transaction-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.transaction-card p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.transaction-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.transaction-card input,
+.transaction-card select,
+.transaction-card textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: none;
+  background: #f3f4f6;
+  font-size: 0.95rem;
+}
+
+.transaction-card textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+.transaction-card input:focus,
+.transaction-card select:focus,
+.transaction-card textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.25);
+}
+
+.confirm-btn {
+  margin-top: 0.5rem;
+  background: #000000;
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.confirm-btn:hover {
+  opacity: 0.95;
+}
+
+.error {
+  margin-top: 1rem;
+  color: #dc2626;
+  text-align: center;
+  font-weight: 500;
+}
+
+.dark-mode .Transaction-page {
+  background:  #121212;
+  color: #f1f5f9;
+}
+
+.dark-mode .Transaction-page h1 {
+  color: #f8fafc;
+}
+
+.dark-mode .subtitle {
+  color: #94a3b8;
+}
+
+.dark-mode .tabs {
+  background: #1e1e1e;
+}
+
+.dark-mode .tabs button {
+  color: #e2e8f0;
+}
+
+.dark-mode .tabs button.active {
+  background: #080a0c;
+  box-shadow: none;
+}
+
+.dark-mode .transaction-card {
+  background: #1e1e1e;
+  color: #f1f5f9;
+  box-shadow: none;
+}
+
+.dark-mode .transaction-card input,
+.dark-mode .transaction-card select,
+.dark-mode .transaction-card textarea {
+  background: #2d323a;
+;
+  color: white;
+}
+
+.dark-mode .transaction-card input::placeholder,
+.dark-mode .transaction-card textarea::placeholder {
+  color: #94a3b8;
+}
+
+.dark-mode .transaction-card input:focus,
+.dark-mode .transaction-card select:focus,
+.dark-mode .transaction-card textarea:focus {
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.4);
+}
+
+.dark-mode .confirm-btn {
+  background: #000000;
+}
+
+.dark-mode .confirm-btn:hover {
+  opacity: 0.9;
+}
+
+.dark-mode .error {
+  color: #f87171;
+}
+

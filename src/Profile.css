@@ -1,0 +1,307 @@
+h2 {
+  margin: 40px;
+  color: #18387d;
+}
+
+h3 {
+  color: #18387d;
+}
+
+strong {
+  color: #18387d;
+}
+
+.profile-page {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.success {
+  background: #e6f7ec;
+  color: #1a7f37;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+}
+
+.profile-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 10px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e0e7ff;
+  color: #2563eb;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.profile-info {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.actions button {
+  margin-left: 10px;
+}
+
+.form-grid {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-grid .full {
+  grid-column: span 2;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+input:disabled {
+  background: #f3f4f6;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.btn-outline {
+  background: #dadcde;
+  border: 1px solid #dadcde;
+  color: #0c1935;
+  padding: 8px 14px;
+  border-radius: 6px;
+ 
+}
+ .btn-outline:hover {
+  background: #1e366c;
+  color: white;
+}
+.security-card {
+  background: #fff;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.security-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.security-item p {
+  color: #777;
+  font-size: 13px;
+}
+
+.security-alert {
+  margin-top: 15px;
+  background: #fff7ed;
+  color: #92400e;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.theme-setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.theme-icon {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.Preferences-card {
+  background: #fff;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.profile-langue {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.profile-langue label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.profile-lang-select {
+  width: 100%;
+  max-width: 240px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.dark-mode .profile-page {
+  background: #121212;
+  color: #f4f4f4;
+}
+
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode strong {
+  color: #f4f4f4;
+}
+
+.dark-mode .subtitle {
+  color: #ccc;
+}
+
+.dark-mode .success {
+  background: #1a7f37;
+  color: #e6f7ec;
+}
+
+.dark-mode .profile-card,
+.dark-mode .profile-info,
+.dark-mode .security-card,
+.dark-mode .Preferences-card
+{
+  background: #1e1e1e;
+  color: #f4f4f4;
+}
+
+.dark-mode .avatar {
+  background: #2563eb;
+  color: #fff;
+}
+
+.dark-mode .badge {
+  background: #334155;
+  color: #60a5fa;
+}
+
+.dark-mode label {
+  color: #aaa;
+}
+
+.dark-mode input {
+  background: #2a2a2a;
+  color: #f4f4f4;
+  border: 1px solid #444;
+}
+
+.dark-mode input:disabled {
+  background: #1b1b1b;
+}
+
+.dark-mode .btn-primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.dark-mode .btn-secondary {
+  background: #334155;
+  color: #f4f4f4;
+}
+
+.dark-mode .btn-outline {
+  border: 1px solid #60a5fa;
+  color: #60a5fa;
+  background: none;
+}
+
+.dark-mode .security-item p {
+  color: #ccc;
+}
+
+.dark-mode .security-alert {
+  background: #4b2e0f;
+  color: #fbbf24;
+}
+.dark-mode .btn-outline:hover {
+  background: #141b2b;
+  color: white;
+}
+
+.dark-mode .profile-langue {
+  border-top-color: #334155;
+}
+
+.dark-mode .profile-lang-select {
+  background: #2a2a2a;
+  color: #f4f4f4;
+  border-color: #444;
+}

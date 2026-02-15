@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #f5f9ff, #ffffff);
+}
+
+.Inscription-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Inscription-card {
+  background: #ffffff;
+  width: 420px;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.Inscription-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.Inscription-btn-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.Inscription-btn-back:hover {
+  background: #e5e7eb;
+  transform: scale(1.05);
+}
+
+.Inscription-btn-back-arrow {
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.Inscription-link {
+  text-align: center;
+  margin-top: 1.2rem;
+  color: #374151;
+}
+
+.Inscription-link span {
+  color: #1a0d7a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.Inscription-link span:hover {
+  text-decoration: underline;
+}
+
+.Inscription-lang-wrap {
+  flex-shrink: 0;
+}
+
+.Inscription-lang-select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  background: #fff;
+  cursor: pointer;
+  color: #374151;
+}
+
+.Inscription-logo {
+  width: 64px;
+  height: 64px;
+  background: #000000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1rem auto;
+  color: white;
+  font-size: 28px;
+}
+
+.Inscription-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  color: #000;
+}
+
+.Inscription-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 1.8rem;
+}
+
+.Inscription-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.Inscription-input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: none;
+  background: #f3f4f6;
+  margin-bottom: 1.2rem;
+  font-size: 15px;
+}
+
+.Inscription-input:focus {
+  outline: 2px solid #1e5bff;
+}
+
+.Inscription-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background: #04060b;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.Inscription-btn:hover {
+  opacity: 0.9;
+}
+
+.Inscription-message {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.Inscription-message.success {
+  color: #16a34a;
+}
+
+.Inscription-message.error {
+  color: #dc2626;
+}
+ 
+.dark-mode .Inscription-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dark-mode .Inscription-card {
+  background: #ffffff;
+  width: 420px;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .Inscription-logo {
+  width: 64px;
+  height: 64px;
+  background: #040409;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1rem auto;
+  color: white;
+  font-size: 28px;
+}
+
+.dark-mode .Inscription-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  color: #000;
+}
+
+.dark-mode .Inscription-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 1.8rem;
+}
+
+.dark-mode .Inscription-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.dark-mode .Inscription-input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 10px;
+  border: none;
+  background: #f3f4f6;
+  margin-bottom: 1.2rem;
+  font-size: 15px;
+}
+
+.dark-mode .Inscription-input:focus {
+  outline: 2px solid #1e5bff;
+}
+
+.dark-mode .Inscription-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background: #04060b;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.dark-mode .Inscription-btn:hover {
+  opacity: 0.9;
+}
+
+.dark-mode .Inscription-message {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.dark-mode .Inscription-message.success {
+  color: #16a34a;
+}
+
+.dark-mode .Inscription-message.error {
+  color: #dc2626;
+}
+.dark-mode .Inscription-input {
+  color: #000;      
+}
+
+.dark-mode .Inscription-input::placeholder {
+  color: #6b7280;     
+}
+
+.dark-mode .Inscription-btn-back {
+  background: #334155;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+.dark-mode .Inscription-btn-back:hover {
+  background: #475569;
+}
+
+.dark-mode .Inscription-link {
+  color: #cbd5e1;
+}
+
+.dark-mode .Inscription-link span {
+  color: #93c5fd;
+}

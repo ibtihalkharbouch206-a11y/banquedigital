@@ -1,0 +1,200 @@
+.statistiques-container {
+  padding: 35px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6f8fb, #eef2ff);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.statistiques-container h1 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1f2937;
+}
+
+.statistiques-subtitle {
+  font-size: 15px;
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 20px 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.25s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #2563eb;
+}
+
+.total-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.label {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 3px 0 0 0;
+}
+
+.value {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 5px;
+}
+
+.amount {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.amount.positive {
+  color: #10b981;
+}
+
+.amount.negative {
+  color: #ef4444;
+}
+
+.empty {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.bar-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.bar-label {
+  font-size: 12px;
+  color: #6b7280;
+  min-width: 75px;
+}
+
+.bar {
+  height: 12px;
+  background: #2563eb;
+  border-radius: 6px;
+  transition: width 0.3s ease;
+}
+
+.bar-value {
+  font-size: 12px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.loading {
+  font-size: 16px;
+  color: #2563eb;
+  text-align: center;
+  padding: 50px 0;
+}
+
+.error {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dark-mode .statistiques-container {
+  background: #121212;
+  color: #f1f5f9;
+}
+
+.dark-mode .statistiques-container h1 {
+  color: #f8fafc;
+}
+
+.dark-mode .statistiques-subtitle {
+  color: #94a3b8;
+}
+
+.dark-mode .stats-grid .stat-card {
+  background: linear-gradient(90deg, #1b1d22, #2f333a);;
+  color: #f1f5f9;
+  box-shadow: none;
+}
+
+.dark-mode .stat-card h3 {
+  color: #f2f3f5;
+}
+
+.dark-mode .total-number {
+  color: #ffffff;
+}
+
+.dark-mode .value {
+  color: #0a53ad;
+}
+
+.dark-mode .amount.positive {
+  color: #0bb64a;
+}
+
+.dark-mode .amount.negative {
+  color: #f87171;
+}
+
+.dark-mode .label,
+.dark-mode .bar-label {
+  color: #94a3b8;
+}
+
+.dark-mode .bar {
+  background: #60a5fa;
+}
+
+.dark-mode .bar-value {
+  color: #f1f5f9;
+}
+
+.dark-mode .empty {
+  color: #94a3b8;
+}
+
+.dark-mode .loading {
+  color: #60a5fa;
+}
+
+.dark-mode .error {
+  background: #7f1d1d;
+  color: #fee2e2;
+}

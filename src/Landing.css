@@ -1,0 +1,324 @@
+.Landing {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Landing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 4rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.Landing-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #050a30;
+  margin: 0;
+}
+
+.Landing-btn-connect {
+  padding: 0.6rem 1.5rem;
+  background: linear-gradient(90deg, #050a30, #26295b);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.Landing-btn-connect:hover {
+  opacity: 0.9;
+}
+
+.Landing-main {
+  padding: 0;
+  max-width: none;
+}
+
+/* Hero Carousel - full width background */
+.Landing-hero-carousel {
+  position: relative;
+  width: 100%;
+  min-height: 70vh;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+.Landing-carousel-slides {
+  position: relative;
+  width: 100%;
+  min-height: 70vh;
+}
+
+.Landing-carousel-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 70vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Landing-carousel-slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.15) 100%);
+  z-index: 0;
+}
+
+.Landing-carousel-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1280px;
+  padding: 3rem 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.Landing-hero-content {
+  max-width: 560px;
+}
+
+.Landing-hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+  margin: 0 0 1rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.Landing-hero-title .highlight {
+  color: #93c5fd;
+}
+
+.Landing-hero-subtitle {
+  font-size: 1.1rem;
+  color: #f1f5f9;
+  line-height: 1.6;
+  margin: 0 0 2rem;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.Landing-btn-primary {
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(90deg, #050a30, #26295b);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.Landing-btn-primary:hover {
+  opacity: 0.9;
+}
+
+
+.Landing-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.Landing-lang-select {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+  background: #fff;
+  cursor: pointer;
+  color: #374151;
+}
+
+.dark-mode .Landing-lang-select {
+  background: #1e293b;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+.Landing-carousel-dots {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  z-index: 2;
+}
+
+.Landing-carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.Landing-carousel-dot.active {
+  background: #1e5bff;
+}
+
+.Landing-carousel-dot:hover:not(.active) {
+  background: #94a3b8;
+}
+
+/* Features Section */
+.Landing-features {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 4rem 4rem;
+}
+
+.Landing-features-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #050a30;
+  margin: 0 0 0.5rem;
+}
+
+.Landing-features-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin: 0 0 2rem;
+}
+
+.Landing-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.Landing-feature-card {
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: box-shadow 0.2s;
+}
+
+.Landing-feature-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.Landing-feature-icon {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.Landing-feature-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #050a30;
+  margin: 0 0 0.5rem;
+}
+
+.Landing-feature-card p {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Dark mode */
+.dark-mode .Landing {
+  background: #0f172a;
+}
+
+.dark-mode .Landing-header {
+  border-bottom-color: #334155;
+}
+
+.dark-mode .Landing-logo {
+  color: #f1f5f9;
+}
+
+.dark-mode .Landing-hero-title {
+  color: #f1f5f9;
+}
+
+.dark-mode .Landing-hero-subtitle {
+  color: #cbd5e1;
+}
+
+.dark-mode .Landing-btn-secondary {
+  background: #334155;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+.dark-mode .Landing-btn-secondary:hover {
+  background: #475569;
+}
+
+.dark-mode .Landing-features-title {
+  color: #f1f5f9;
+}
+
+.dark-mode .Landing-features-subtitle {
+  color: #94a3b8;
+}
+
+.dark-mode .Landing-feature-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark-mode .Landing-feature-card h3 {
+  color: #f1f5f9;
+}
+
+.dark-mode .Landing-feature-card p {
+  color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .Landing-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .Landing-header {
+    padding: 1rem 1.5rem;
+  }
+
+  .Landing-carousel-overlay {
+    padding: 2rem 1.5rem;
+  }
+
+  .Landing-hero-title {
+    font-size: 1.75rem;
+  }
+
+  .Landing-features {
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .Landing-features-grid {
+    grid-template-columns: 1fr;
+  }
+}

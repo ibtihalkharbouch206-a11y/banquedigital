@@ -1,0 +1,81 @@
+.user-profile {
+  position: absolute;
+  top: 60px;
+  right: 10px;
+  width: 250px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  z-index: 100;
+}
+
+.user-summary p {
+  margin: 0 0 0.5rem 0;
+  font-weight: 500;
+}
+
+.user-summary button {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.user-summary button:hover {
+  background-color: #1e40af;
+}
+
+.user-form input {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  margin-bottom: 0.7rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+}
+
+.user-form input:focus {
+  border-color: #2563eb;
+}
+
+.user-form .form-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.user-form button {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.user-form button[type="submit"] {
+  background-color: #16a34a;
+  color: #fff;
+}
+
+.user-form button[type="submit"]:hover {
+  background-color: #15803d;
+}
+
+.user-form button[type="button"] {
+  background-color: #dc2626;
+  color: #fff;
+}
+
+.user-form button[type="button"]:hover {
+  background-color: #b91c1c;
+}
+
+.success {
+  color: #16a34a;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 13px;
+}
